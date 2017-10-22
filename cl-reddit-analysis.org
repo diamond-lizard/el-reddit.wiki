@@ -13,7 +13,7 @@
   |    42 | cl-reddit.asd  | [[https://common-lisp.net/project/asdf/][ASDF]] package metadata (license, dependencies, credits, components, etc) |
   |   202 | cl-reddit.lisp | API call definitions                                                    |
   |   418 | datatypes.lisp | Base classes and json to thing constructors                             |
-  |    32 | globals.lisp   | 3 paramters: \*escape\*, \*user-agent\*, and \*reddit\*                 |
+  |    32 | globals.lisp   | 3 paramters: `*escape*`, `*user-agent*`, and `*reddit*`                 |
   |   175 | package.lisp   | More package metadata (mostly exports)                                  |
   |    60 | url.lisp       | URL helper functions                                                    |
   |   126 | util.lisp      | Helper functions and helper macros                                      |
