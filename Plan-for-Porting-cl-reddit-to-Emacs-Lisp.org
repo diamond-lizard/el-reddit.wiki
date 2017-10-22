@@ -1,1 +1,11 @@
-* Plan for porting cl-reddit to Emacs Lisp
+* Analysis
+** TODO - Perform and document a quick, general analysis of cl-reddit
+** TODO - Perform and document a more detailed analysis of cl-reddit.  This analysis will consist of:
+*** Checking functions each file in cl-reddit to see if they have eLisp equivalents
+*** Checking function arguments and calls to see how easily they can be translated to eLisp
+*** Find eLisp equivalents of any CL libraries used in cl-reddit
+** TODO - To be continued, based on the findings of the above.
+* Implementation
+** TODO - To be continued, based on the findings of the above.
+
+Note: GitHub issues should be created for each of the above tasks, for each file.
