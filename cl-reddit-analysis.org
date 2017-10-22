@@ -6,30 +6,31 @@
   eLisp (especially using the cl package), and the use of a handful of
   CL libraries which should have eLisp equivalents.
 
-* cl-reddit files - summaries
+* cl-reddit files - preliminary analysis
   |-------+----------------+-------------------------------------------------------------------------|
   | Lines | File           | Purpose                                                                 |
   |-------+----------------+-------------------------------------------------------------------------|
-  |    42 | cl-reddit.asd  | [[https://common-lisp.net/project/asdf/][ASDF]] package metadata (license, dependencies, credits, components, etc) |
-  |   202 | cl-reddit.lisp | API call definitions                                                    |
-  |   418 | datatypes.lisp | Base classes and json to thing constructors                             |
-  |    32 | globals.lisp   | 3 paramters: `*escape*`, `*user-agent*`, and `*reddit*`                 |
-  |   175 | package.lisp   | More package metadata (mostly exports)                                  |
-  |    60 | url.lisp       | URL helper functions                                                    |
-  |   126 | util.lisp      | Helper functions and helper macros                                      |
+  |    42 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/cl-reddit.asd][cl-reddit.asd]]  | [[https://common-lisp.net/project/asdf/][ASDF]] package metadata (license, dependencies, credits, components, etc) |
+  |   202 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/cl-reddit.lisp][cl-reddit.lisp]] | API call definitions                                                    |
+  |   418 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/datatypes.lisp][datatypes.lisp]] | Base classes and json to thing constructors                             |
+  |    32 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/globals.lisp][globals.lisp]]   | 3 paramters: `*escape*`, `*user-agent*`, and `*reddit*`                 |
+  |   175 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/package.lisp][package.lisp]]   | More package metadata (mostly exports)                                  |
+  |    60 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/url.lisp][url.lisp]]       | URL helper functions                                                    |
+  |   126 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/url.lisp][util.lisp]]      | Helper functions and helper macros                                      |
   |-------+----------------+-------------------------------------------------------------------------|
   |  1055 | TOTALS         |                                                                         |
   #+TBLFM: @>$1=vsum(@2..@-1)
 
-* cl-reddit files - preliminary analysis
+* cl-reddit files - detailed analysis
+  For detailed analysis of each file, see the comments inside the files themselves on the [[https://github.com/diamond-lizard/el-reddit/tree/elisp_compatibility_annotations][elisp_compatibility_annotations]] branch
   |----------------+---------------------+------------------------------------------------------------|
   | File           | eLisp compatibility | Challenges                                                 |
   |----------------+---------------------+------------------------------------------------------------|
-  | cl-reddit.asd  |                  0% | Minor: Need to rewrite for eLisp package manager(s)        |
-  | cl-reddit.lisp |                 80% | Minor: Format spec conversion and use of keyword arguments |
-  | datatypes.lisp |                     |                                                            |
-  | globals.lisp   |                     |                                                            |
-  | package.lisp   |                  0% | Minor: Need to rewrite for eLisp package manager(s)        |
-  | url.lisp       |                     |                                                            |
-  | util.lisp      |                     |                                                            |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/cl-reddit.asd][cl-reddit.asd]]  |                  0% | Minor: Need to rewrite for eLisp package manager(s)        |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/cl-reddit.lisp][cl-reddit.lisp]] |                 80% | Minor: Format spec conversion and use of keyword arguments |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/datatypes.lisp][datatypes.lisp]] |                     |                                                            |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/globals.lisp][globals.lisp]]   |                     |                                                            |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/package.lisp][package.lisp]]   |                  0% | Minor: Need to rewrite for eLisp package manager(s)        |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/url.lisp][url.lisp]]       |                     |                                                            |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/url.lisp][util.lisp]]      |                     |                                                            |
   |----------------+---------------------+------------------------------------------------------------|
