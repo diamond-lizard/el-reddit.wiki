@@ -2,7 +2,7 @@
 ** [[https://github.com/diamond-lizard/el-reddit/wiki/plan-for-porting-cl-reddit][Plan for porting cl-reddit]]
 ** [[https://github.com/diamond-lizard/el-reddit/wiki/cl-reddit-analysis][cl-reddit analysis]]
 ** Resources
-*** [[https://github.com/jperson/cl-reddit][cl-reddit]]
+*** [[https://github.com/jperson/cl-reddit][cl-reddit GitHub repo]]
 *** [[http://www.reddit.com/dev/api][Reddit live API documentation]]
 *** [[https://github.com/reddit/reddit/wiki/API][Reddit API wiki]] (important rules and restrictions on using the Reddit API are here)
 *** [[https://github.com/reddit/reddit/wiki/API-Wrappers][Reddit API wrappers]] (links to Reddit API bindings in other programming languages)
