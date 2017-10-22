@@ -1,4 +1,6 @@
 * el-reddit
+** [[https://github.com/diamond-lizard/el-reddit/wiki/porting-plan][Porting Plan]]
+** [[https://github.com/diamond-lizard/el-reddit/wiki/cl-reddit-analysis][cl-reddit analysis]]
 ** Resources
 *** [[https://github.com/jperson/cl-reddit][cl-reddit]]
 *** [[http://www.reddit.com/dev/api][Reddit live API documentation]]
