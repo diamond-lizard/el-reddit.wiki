@@ -22,7 +22,7 @@
   |  1055 | TOTALS         |                                                                         |
   #+TBLFM: @>$1=vsum(@2..@-1)
 
-* cl-reddit files - detailed analysis
+* cl-reddit files - detailed compatibility analysis
   For detailed analysis of each file (with the exception of cl-reddit.asd and package.lisp), see the comments inside the files themselves on the [[https://github.com/diamond-lizard/el-reddit/tree/elisp_compatibility_annotations][elisp_compatibility_annotations]] branch.
 
   Note: Links in this table are to annotated versions of these files, with extra comments containing analysis.
