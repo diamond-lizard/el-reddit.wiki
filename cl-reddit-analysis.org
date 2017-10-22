@@ -10,13 +10,13 @@
   |-------+----------------+-------------------------------------------------------------------------|
   | Lines | File           | Purpose                                                                 |
   |-------+----------------+-------------------------------------------------------------------------|
-  |    42 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/cl-reddit.asd][cl-reddit.asd]]  | [[https://common-lisp.net/project/asdf/][ASDF]] package metadata (license, dependencies, credits, components, etc) |
-  |   202 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/cl-reddit.lisp][cl-reddit.lisp]] | API call definitions                                                    |
-  |   418 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/datatypes.lisp][datatypes.lisp]] | Base classes and json to thing constructors                             |
-  |    32 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/globals.lisp][globals.lisp]]   | 3 paramters: `*escape*`, `*user-agent*`, and `*reddit*`                 |
-  |   175 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/package.lisp][package.lisp]]   | More package metadata (mostly exports)                                  |
-  |    60 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/url.lisp][url.lisp]]       | URL helper functions                                                    |
-  |   126 | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/url.lisp][util.lisp]]      | Helper functions and helper macros                                      |
+  |    42 | [[https://github.com/diamond-lizard/el-reddit/blob/34d992f5fe156f95865ab3a00a2bb9ebf5d40dea/cl-reddit.asd][cl-reddit.asd]]  | [[https://common-lisp.net/project/asdf/][ASDF]] package metadata (license, dependencies, credits, components, etc) |
+  |   202 | [[https://github.com/diamond-lizard/el-reddit/blob/34d992f5fe156f95865ab3a00a2bb9ebf5d40dea/cl-reddit.lisp][cl-reddit.lisp]] | API call definitions                                                    |
+  |   418 | [[https://github.com/diamond-lizard/el-reddit/blob/34d992f5fe156f95865ab3a00a2bb9ebf5d40dea/datatypes.lisp][datatypes.lisp]] | Base classes and json to thing constructors                             |
+  |    32 | [[https://github.com/diamond-lizard/el-reddit/blob/34d992f5fe156f95865ab3a00a2bb9ebf5d40dea/globals.lisp][globals.lisp]]   | 3 paramters: `*escape*`, `*user-agent*`, and `*reddit*`                 |
+  |   175 | [[https://github.com/diamond-lizard/el-reddit/blob/34d992f5fe156f95865ab3a00a2bb9ebf5d40dea/package.lisp][package.lisp]]   | More package metadata (mostly exports)                                  |
+  |    60 | [[https://github.com/diamond-lizard/el-reddit/blob/34d992f5fe156f95865ab3a00a2bb9ebf5d40dea/url.lisp][url.lisp]]       | URL helper functions                                                    |
+  |   126 | [[https://github.com/diamond-lizard/el-reddit/blob/34d992f5fe156f95865ab3a00a2bb9ebf5d40dea/util.lisp][util.lisp]]      | Helper functions and helper macros                                      |
   |-------+----------------+-------------------------------------------------------------------------|
   |  1055 | TOTALS         |                                                                         |
   #+TBLFM: @>$1=vsum(@2..@-1)
