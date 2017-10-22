@@ -1,6 +1,6 @@
 * 1. Analysis
-** 1. TODO - Quick analysis
-   Perform and document a quick, general analysis of cl-reddit
+** 1. DONE - Quick analysis
+   Performed and document a quick, general analysis of cl-reddit.  See: [[https://github.com/diamond-lizard/el-reddit/wiki/cl-reddit-analysis][cl-reddit analysis]]
 ** 2. TODO - Detailed analysis
    Perform and document a more detailed analysis of cl-reddit.  This analysis will consist of:
 *** Function equivalence
