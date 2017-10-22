@@ -28,14 +28,14 @@
   Note: Links in this table are to annotated versions of these files, with extra comments containing analysis.
 
   Note: No detailed analysis was performed of cl-reddit.asd or package.lisp because they are completely incompatible and will need to be completely rewritten.
-  |----------------+---------------------+----------------------------------------------------------------------------------------------------|
-  | File           | eLisp compatibility | Challenges                                                                                         |
-  |----------------+---------------------+----------------------------------------------------------------------------------------------------|
-  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/cl-reddit.asd][cl-reddit.asd]]  |                  0% | Minor: Need to rewrite for eLisp package manager(s)                                                |
-  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/cl-reddit.lisp][cl-reddit.lisp]] |                 80% | Minor: Format spec conversion, default values for optional arguments, and use of keyword arguments |
-  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/datatypes.lisp][datatypes.lisp]] |                     |                                                                                                    |
-  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/globals.lisp][globals.lisp]]   |                     |                                                                                                    |
-  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/package.lisp][package.lisp]]   |                  0% | Minor: Need to rewrite for eLisp package manager(s)                                                |
-  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/url.lisp][url.lisp]]       |                     |                                                                                                    |
-  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/url.lisp][util.lisp]]      |                     |                                                                                                    |
-  |----------------+---------------------+----------------------------------------------------------------------------------------------------|
+  |----------------+---------------------+----------------------------------------------------------------------------------------------------------+--------------------|
+  | File           | eLisp compatibility | Challenges                                                                                               | External libraries |
+  |----------------+---------------------+----------------------------------------------------------------------------------------------------------+--------------------|
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/cl-reddit.asd][cl-reddit.asd]]  |                  0% | Minor: Need to rewrite for eLisp package manager(s)                                                      | N/A                |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/cl-reddit.lisp][cl-reddit.lisp]] |                 80% | Minor: Format spec conversion, default values for optional arguments, and use of keyword arguments       | none               |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/datatypes.lisp][datatypes.lisp]] |                 80% | Minor: "volatile" and "created" super class inheritance (might not be necessary), alexandria:switch call | alexandria:switch  |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/globals.lisp][globals.lisp]]   |                     |                                                                                                          |                    |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/package.lisp][package.lisp]]   |                  0% | Minor: Need to rewrite for eLisp package manager(s)                                                      |                    |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/url.lisp][url.lisp]]       |                     |                                                                                                          |                    |
+  | [[https://github.com/diamond-lizard/el-reddit/blob/elisp_compatibility_annotations/url.lisp][util.lisp]]      |                     |                                                                                                          |                    |
+  |----------------+---------------------+----------------------------------------------------------------------------------------------------------+--------------------|
