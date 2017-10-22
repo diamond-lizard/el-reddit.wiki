@@ -6,7 +6,7 @@
   eLisp (especially using the cl package), and the use of a handful of
   CL libraries which should have eLisp equivalents.
 
-* cl-reddit file summary
+* cl-reddit files - summaries
   |-------+----------------+-------------------------------------------------------------------------|
   | Lines | File           | Purpose                                                                 |
   |-------+----------------+-------------------------------------------------------------------------|
@@ -20,3 +20,16 @@
   |-------+----------------+-------------------------------------------------------------------------|
   |  1055 | TOTALS         |                                                                         |
   #+TBLFM: @>$1=vsum(@2..@-1)
+
+* cl-reddit files - preliminary analysis
+  |----------------+---------------------+------------------------------------------------------------|
+  | File           | eLisp compatibility | Challenges                                                 |
+  |----------------+---------------------+------------------------------------------------------------|
+  | cl-reddit.asd  |                  0% | Minor: Need to rewrite for eLisp package manager(s)        |
+  | cl-reddit.lisp |                 80% | Minor: Format spec conversion and use of keyword arguments |
+  | datatypes.lisp |                     |                                                            |
+  | globals.lisp   |                     |                                                            |
+  | package.lisp   |                  0% | Minor: Need to rewrite for eLisp package manager(s)        |
+  | url.lisp       |                     |                                                            |
+  | util.lisp      |                     |                                                            |
+  |----------------+---------------------+------------------------------------------------------------|
