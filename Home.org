@@ -1,5 +1,5 @@
 * el-reddit
-** [[https://github.com/diamond-lizard/el-reddit/wiki/plan-for-porting-cl-reddit][Plan for porting cl-reddit]]
+** [[https://github.com/diamond-lizard/el-reddit/wiki/plan-for-porting-cl-reddit-to-emacs-lisp][Plan for porting cl-reddit to Emacs Lisp]]
 ** [[https://github.com/diamond-lizard/el-reddit/wiki/cl-reddit-analysis][cl-reddit analysis]]
 ** Resources
 *** [[https://github.com/jperson/cl-reddit][cl-reddit GitHub repo]]
