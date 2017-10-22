@@ -7,16 +7,16 @@
   CL libraries which should have eLisp equivalents.
 
 * cl-reddit file summary
-  |-------+----------------+---------|
-  | Lines | File           | Purpose |
-  |-------+----------------+---------|
-  |    42 | cl-reddit.asd  |         |
-  |   202 | cl-reddit.lisp |         |
-  |   418 | datatypes.lisp |         |
-  |    32 | globals.lisp   |         |
-  |   175 | package.lisp   |         |
-  |    60 | url.lisp       |         |
-  |   126 | util.lisp      |         |
-  |-------+----------------+---------|
-  |  1055 | TOTALS         |         |
+  |-------+----------------+-------------------------------------------------------------------------|
+  | Lines | File           | Purpose                                                                 |
+  |-------+----------------+-------------------------------------------------------------------------|
+  |    42 | cl-reddit.asd  | [[https://common-lisp.net/project/asdf/][ASDF]] package metadata (license, dependencies, credits, components, etc) |
+  |   202 | cl-reddit.lisp |                                                                         |
+  |   418 | datatypes.lisp |                                                                         |
+  |    32 | globals.lisp   |                                                                         |
+  |   175 | package.lisp   | More package metadata (mostly exports)                                  |
+  |    60 | url.lisp       |                                                                         |
+  |   126 | util.lisp      |                                                                         |
+  |-------+----------------+-------------------------------------------------------------------------|
+  |  1055 | TOTALS         |                                                                         |
   #+TBLFM: @>$1=vsum(@2..@-1)
