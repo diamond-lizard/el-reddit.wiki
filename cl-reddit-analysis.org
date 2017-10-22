@@ -11,7 +11,7 @@
   | Lines | File           | Purpose                                                                 |
   |-------+----------------+-------------------------------------------------------------------------|
   |    42 | cl-reddit.asd  | [[https://common-lisp.net/project/asdf/][ASDF]] package metadata (license, dependencies, credits, components, etc) |
-  |   202 | cl-reddit.lisp |                                                                         |
+  |   202 | cl-reddit.lisp | API call definitions                                                    |
   |   418 | datatypes.lisp |                                                                         |
   |    32 | globals.lisp   |                                                                         |
   |   175 | package.lisp   | More package metadata (mostly exports)                                  |
