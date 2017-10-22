@@ -1,7 +1,22 @@
 * Overview
-  [[https://github.com/jperson/cl-reddit][cl-reddit]] is a relatively small library: 1081 lines.  It's
+  [[https://github.com/jperson/cl-reddit][cl-reddit]] is a relatively small library: 1055 lines.  It's
   relatively straight forward.  There's no deep magic in it.  The
   closest it comes to magic is using a handful of macros.  The rest is
   mostly pretty standard Common Lisp that should be easily ported to
   eLisp (especially using the cl package), and the use of a handful of
   CL libraries which should have eLisp equivalents.
+
+* cl-reddit file summary
+  |-------+----------------+---------|
+  | Lines | File           | Purpose |
+  |-------+----------------+---------|
+  |    42 | cl-reddit.asd  |         |
+  |   202 | cl-reddit.lisp |         |
+  |   418 | datatypes.lisp |         |
+  |    32 | globals.lisp   |         |
+  |   175 | package.lisp   |         |
+  |    60 | url.lisp       |         |
+  |   126 | util.lisp      |         |
+  |-------+----------------+---------|
+  |  1055 | Totals         |         |
+  #+TBLFM: @>$1=vsum(@2..@-1)
