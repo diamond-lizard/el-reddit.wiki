@@ -1,0 +1,1 @@
+* Plan for porting cl-reddit to Emacs Lisp
