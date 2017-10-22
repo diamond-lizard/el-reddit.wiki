@@ -7,3 +7,4 @@
 *** [[https://github.com/reddit/reddit/wiki/API][Reddit API wiki]] (important rules and restrictions on using the Reddit API are here)
 *** [[https://github.com/reddit/reddit/wiki/API-Wrappers][Reddit API wrappers]] (links to Reddit API bindings in other programming languages)
 *** [[https://github.com/reddit/reddit/wiki/OAuth2][Reddit Oauth2 documentation]]
+*** [[http://www.lispworks.com/documentation/HyperSpec/Front/X_Mast_9.htm][Common Lisp HyperSpec (Index)]]
