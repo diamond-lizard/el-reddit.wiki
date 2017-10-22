@@ -3,9 +3,12 @@
    Perform and document a quick, general analysis of cl-reddit
 ** 2. TODO - Detailed analysis
    Perform and document a more detailed analysis of cl-reddit.  This analysis will consist of:
-*** Checking functions each file in cl-reddit to see if they have eLisp equivalents
-*** Checking function arguments and calls to see how easily they can be translated to eLisp
-*** Find eLisp equivalents of any CL libraries used in cl-reddit
+*** Function equivalence
+    Check functions in each file in cl-reddit to see if they have eLisp equivalents
+*** Argument equivalence
+    Check function arguments and calls to see how easily they can be translated to eLisp
+*** Library equivalence
+    Find eLisp equivalents of any CL libraries used in cl-reddit
 ** 3. TODO - ...
    To be continued, based on the findings of the above.
 * 2. Implementation
