@@ -1,11 +1,15 @@
 * 1. Analysis
-** 1. TODO - Perform and document a quick, general analysis of cl-reddit
-** 2. TODO - Perform and document a more detailed analysis of cl-reddit.  This analysis will consist of:
+** 1. TODO - Quick analysis
+   Perform and document a quick, general analysis of cl-reddit
+** 2. TODO - Detailed analysis
+   Perform and document a more detailed analysis of cl-reddit.  This analysis will consist of:
 *** Checking functions each file in cl-reddit to see if they have eLisp equivalents
 *** Checking function arguments and calls to see how easily they can be translated to eLisp
 *** Find eLisp equivalents of any CL libraries used in cl-reddit
-** 3. TODO - To be continued, based on the findings of the above.
+** 3. TODO - ...
+   To be continued, based on the findings of the above.
 * 2. Implementation
-** 1. TODO - To be continued, based on the findings of the above.
+** 1. TODO - ...
+   To be continued, based on the findings of the above.
 
 Note: GitHub issues should be created for each of the above tasks, for each file.
